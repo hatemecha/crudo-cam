@@ -1,0 +1,45 @@
+<resources>
+    <string name="app_name">CrudoCam</string>
+    <string name="camera_switch">Cambiar entre cámara trasera y frontal</string>
+    <string name="flash_off">Flash apagado</string>
+    <string name="flash_auto">Flash automático</string>
+    <string name="flash_on">Flash siempre</string>
+    <string name="flash_screen">Luz de pantalla</string>
+    <string name="mirror_saved_selfies">Reflejar la foto selfie</string>
+    <string name="mirror_saved_selfies_description">Desactivado por defecto. Actívalo sólo si querés guardar texto y objetos al revés.</string>
+    <string name="captures">Capturas</string>
+    <string name="no_pending_captures">No hay capturas pendientes</string>
+    <string name="open_gallery">Abrir galería de CrudoCam</string>
+    <string name="take_photo">Tomar fotografía</string>
+    <string name="preparing_camera">Preparando cámara…</string>
+    <string name="open_settings">Abrir configuración</string>
+    <string name="capture_mode_info">Información sobre el modo de captura</string>
+    <string name="manufacturer_processing">Procesamiento del fabricante</string>
+    <string name="understood">Entendido</string>
+    <string name="back">Volver</string>
+    <string name="reset">Restablecer</string>
+    <string name="cancel">Cancelar</string>
+    <string name="confirm">Confirmar</string>
+    <string name="close">Cerrar</string>
+    <string name="gallery">Galería</string>
+    <string name="delete_photo">Eliminar fotografía</string>
+    <string name="delete_photo_body">La fotografía se eliminará de Pictures/CrudoCam.</string>
+    <string name="delete">Eliminar</string>
+    <string name="share_diagnostics">Compartir JSON/texto</string>
+    <string name="rebuild_catalog">Reconstruir catálogo</string>
+    <string name="open_photo">Abrir %1$s</string>
+    <string name="about_crudocam">Acerca de CrudoCam</string>
+    <string name="crudocam_version">Versión de CrudoCam</string>
+    <string name="current_capture_format">Formato de captura actual</string>
+    <string name="save_folder">Carpeta de guardado</string>
+    <string name="save_folder_value">Pictures/CrudoCam</string>
+    <string name="setting_value_description">%1$s. %2$s</string>
+    <plurals name="processing_photos">
+        <item quantity="one">Procesando %d foto</item>
+        <item quantity="other">Procesando %d fotos</item>
+    </plurals>
+    <plurals name="pending_captures_description">
+        <item quantity="one">%d captura pendiente</item>
+        <item quantity="other">%d capturas pendientes</item>
+    </plurals>
+</resources>

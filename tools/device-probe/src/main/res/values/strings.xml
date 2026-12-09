@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">CrudoCam Device Probe</string>
+    <string name="probe_title">CrudoCam / Device Probe</string>
+    <string name="grant_permission">Dar permiso</string>
+    <string name="refresh">Releer</string>
+    <string name="export_json">Exportar JSON</string>
+</resources>
